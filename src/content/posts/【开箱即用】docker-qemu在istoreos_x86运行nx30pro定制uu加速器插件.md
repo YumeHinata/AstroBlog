@@ -15,6 +15,16 @@ draft: false
 
 封面图：[https://www.pixiv.net/artworks/140018479](https://www.pixiv.net/artworks/140018479)
 
+## 新增提示：
+
+这篇文章内的仓库已经归档，因为幻梦有了一个全新的、基本上算是完全体的加速器插件了。
+
+新项目在此 [YumeHinata/luci-app-uugamebooster-x86](https://github.com/YumeHinata/luci-app-uugamebooster-x86/)
+
+::github{repo="YumeHinata/luci-app-uugamebooster-x86"}
+
+我们新项目、新文章见咯。
+
 ## 声明：
 
 这个版本是Deepseek辅助搓出来的，主要开发贡献者是DS，目前仅能够日常使用，有没有更多的bug还不知道。**这个项目仅为学习Qemu和Docker使用，请勿进行盈利，尊重网易的知识产权。**
